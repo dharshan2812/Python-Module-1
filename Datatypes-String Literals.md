@@ -8,8 +8,20 @@ To write a Python program to read a string from the user and then print it.
 2. Use `input()` to read a string from the user and store it in the variable.
 3. Print the value stored in the variable.
 
-## 🧾 Program
+## 📝 Program
+
+```python
+men_stepped_on_the_moon = input("Enter a string: ")
+print(men_stepped_on_the_moon)
+```
 
 ## Output
 
+```
+Enter a string: 12 men stepped on the moon
+12 men stepped on the moon
+```
+
 ## Result
+
+Thus, the Python program to read a string from the user and print it was written and executed successfully, and the output was verified.
